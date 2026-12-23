@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-161620-7052-FoltzConcurrenceFloor",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "bb8b97bb59277dbc85b4ac43e3083bf532454ce50fb07c2dba0153380b49e6db",
+      "source": {
+        "revision": "e7e0936c40062cb2a3720192307fcb9b7e4f9053",
+        "path": "README.md",
+        "sha256": "2a2b9cf54b3d9023736bc5a2ac2f35ecccc95fd78414dee9bf40967da2960d43",
+        "authors": [
+          "Scott M. Foltz"
+        ],
+        "locator": "OEIS A401168, revision fourteen, lines five and ten, least exponent and conjecture for all positive indices",
+        "prior_credit": "Scott M. Foltz posed this conjecture in the third revision of A401168. Open Math Agents verifies that the proposed exponent works. Minimality for all indices remains open. Malcolm McBratney reports a larger finite check in Theorem C of an unreviewed note."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $n\\ge1$, set $$u=2n(n+1),\\qquad x=\\frac{u}{u+1},\\qquad L=\\log(2+\\sqrt{3}).$$ For each integer $k\\ge0$, put $$C_n(k)=\\frac{2x^k}{1+x^{2k}}.$$ Let $a(n)$ be the least $k$ with $C_n(k)<1/2$.\n\nIs the following identity true for every positive integer $n$?\n\n$$a(n)=\\left\\lfloor L\\left(2n^2+2n+\\tfrac12\\right)\\right\\rfloor+1.$$",
+          "title": "Does Foltz’s quadratic floor always give the first crossing below one half?",
+          "value": "Finding one exponent that works leaves open whether a smaller exponent already crosses the threshold."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge1$，令 $$u=2n(n+1),\\qquad x=\\frac{u}{u+1},\\qquad L=\\log(2+\\sqrt{3}).$$ 对每个整数 $k\\ge0$，记 $$C_n(k)=\\frac{2x^k}{1+x^{2k}}.$$ 令 $a(n)$ 为满足 $C_n(k)<1/2$ 的最小非负整数 $k$。\n\n是否每个正整数 $n$ 都满足下式？\n\n$$a(n)=\\left\\lfloor L\\left(2n^2+2n+\\tfrac12\\right)\\right\\rfloor+1.$$",
+          "title": "Foltz 的二次取整公式是否总能给出共生度首次低于一半的次数？",
+          "value": "即使给出的指数能使共生度降到一半以下，仍要确定是否有更小的指数已经达到这一条件。"
+        }
+      }
+    }
+  }
 }
