@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "bb8b97bb59277dbc85b4ac43e3083bf532454ce50fb07c2dba0153380b49e6db",
-      "source": {
-        "revision": "e7e0936c40062cb2a3720192307fcb9b7e4f9053",
-        "path": "README.md",
-        "sha256": "2a2b9cf54b3d9023736bc5a2ac2f35ecccc95fd78414dee9bf40967da2960d43",
-        "authors": [
-          "Scott M. Foltz"
-        ],
-        "locator": "OEIS A401168, revision fourteen, lines five and ten, least exponent and conjecture for all positive indices",
-        "prior_credit": "Scott M. Foltz posed this conjecture in the third revision of A401168. Open Math Agents verifies that the proposed exponent works. Minimality for all indices remains open. Malcolm McBratney reports a larger finite check in Theorem C of an unreviewed note."
-      },
       "reading": {
         "en": {
           "statement": "For each integer $n\\ge1$, set $$u=2n(n+1),\\qquad x=\\frac{u}{u+1},\\qquad L=\\log(2+\\sqrt{3}).$$ For each integer $k\\ge0$, put $$C_n(k)=\\frac{2x^k}{1+x^{2k}}.$$ Let $a(n)$ be the least $k$ with $C_n(k)<1/2$.\n\nIs the following identity true for every positive integer $n$?\n\n$$a(n)=\\left\\lfloor L\\left(2n^2+2n+\\tfrac12\\right)\\right\\rfloor+1.$$",
@@ -35,7 +23,43 @@
           "title": "Foltz 的二次取整公式是否总能给出共生度首次低于一半的次数？",
           "value": "即使给出的指数能使共生度降到一半以下，仍要确定是否有更小的指数已经达到这一条件。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The quantifier includes the first index and extends without an upper bound. The floor is taken after multiplication and one is added outside it.",
+        "correspondence": {
+          "conclusion": "The proposed integer belongs to the defining set and is at most every member.",
+          "correspondence": "The least-element predicate tests both attainment and minimality. The floor on nonnegative reals agrees with the ordinary floor of this positive expression. The quantifier includes the first index and extends without an upper bound. The floor is taken after multiplication and one is added outside it.",
+          "definitions": "Use the natural logarithm and positive square root. The threshold is strict. The floor is applied to the full product.",
+          "hypotheses": "Every positive integer index with no cutoff.",
+          "reviewer": "site-review-BU3YW_KU-sY44bbv1qFWEwDnZWYKM5B-SOzHn7vVRSs",
+          "scope": "The quantifier includes the first index and extends without an upper bound. The floor is taken after multiplication and one is added outside it.",
+          "source_statement": "For each integer $n\\ge1$, set $$u=2n(n+1),\\qquad x=\\frac{u}{u+1},\\qquad L=\\log(2+\\sqrt{3}).$$ For each integer $k\\ge0$, put $$C_n(k)=\\frac{2x^k}{1+x^{2k}}.$$ Let $a(n)$ be the least $k$ with $C_n(k)<1/2$.\n\nIs the following identity true for every positive integer $n$?\n\n$$a(n)=\\left\\lfloor L\\left(2n^2+2n+\\tfrac12\\right)\\right\\rfloor+1.$$"
+        },
+        "dependencies": "Natural exponents, real powers, logarithms, the square root, integer parts, finite lists and limits as appropriate to this target.",
+        "domains": "Use the natural logarithm and positive square root. The threshold is strict. The floor is applied to the full product.",
+        "evidence": {
+          "audit_sha256": "c6146e4b7e96f6e026d458af6c586dcbcf2a6e225d4c8d8ab05a8e20670ced99",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f2a2af3addd39ba9fc84a50534908613d0bb267bd7a09f0770bd267c1f56bdeb"
+        },
+        "nonvacuity": "At the first index five faces leave the concurrence above one half and six put it below one half.",
+        "preparer": "site-publication-e7e0936c40062cb2a3720192307fcb9b7e4f9053",
+        "reviewer": "site-review-BU3YW_KU-sY44bbv1qFWEwDnZWYKM5B-SOzHn7vVRSs",
+        "source_sha256": "2a2b9cf54b3d9023736bc5a2ac2f35ecccc95fd78414dee9bf40967da2960d43",
+        "target_digest": "bb8b97bb59277dbc85b4ac43e3083bf532454ce50fb07c2dba0153380b49e6db"
+      },
+      "source": {
+        "authors": [
+          "Scott M. Foltz"
+        ],
+        "locator": "OEIS A401168, revision fourteen, lines five and ten, least exponent and conjecture for all positive indices",
+        "path": "README.md",
+        "prior_credit": "Scott M. Foltz posed this conjecture in the third revision of A401168. Open Math Agents verifies that the proposed exponent works. Minimality for all indices remains open. Malcolm McBratney reports a larger finite check in Theorem C of an unreviewed note.",
+        "revision": "e7e0936c40062cb2a3720192307fcb9b7e4f9053",
+        "sha256": "2a2b9cf54b3d9023736bc5a2ac2f35ecccc95fd78414dee9bf40967da2960d43"
+      },
+      "state": "ready",
+      "target_digest": "bb8b97bb59277dbc85b4ac43e3083bf532454ce50fb07c2dba0153380b49e6db"
     }
   }
 }
