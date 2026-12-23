@@ -1,0 +1,133 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The positive-index domain includes index one, where the exact first crossing is six. The parameter is twice the product of the positive index and that index plus one. At index one it is exactly four.",
+      "clause": "parameter",
+      "conclusion": "The parameter is twice the product of the positive index and that index plus one. At index one it is exactly four.",
+      "definitions": "The parameter is twice the product of the positive index and that index plus one. At index one it is exactly four.",
+      "dependencies": "The exact Lean definitions use ordinary real arithmetic, natural powers and real logarithms. The checked mathematical correspondence for this clause follows from the assigned definitions. The parameter is twice the product of the positive index and that index plus one. At index one it is exactly four.",
+      "hypotheses": "Positive index ensures a positive denominator, a base in the open unit interval and a positive logarithmic constant. The parameter is twice the product of the positive index and that index plus one. At index one it is exactly four.",
+      "nonvacuity": "The test fails at zero faces and the base powers tend to zero, so the first crossing exists. The parameter is twice the product of the positive index and that index plus one. At index one it is exactly four.",
+      "quantifiers": "Every positive natural index is included without a cutoff. The competing exponents in IsLeast are all nonnegative naturals.",
+      "scope_and_credit": "The source names Foltz on the entry that poses the all-index conjecture. Later Lean and numerical work is only partial for this quantifier. The parameter is twice the product of the positive index and that index plus one. At index one it is exactly four.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive-index domain includes index one, where the exact first crossing is six. The base is the parameter divided by one plus the parameter. The denominator is positive and the base lies strictly between zero and one.",
+      "clause": "base",
+      "conclusion": "The base is the parameter divided by one plus the parameter. The denominator is positive and the base lies strictly between zero and one.",
+      "definitions": "The base is the parameter divided by one plus the parameter. The denominator is positive and the base lies strictly between zero and one.",
+      "dependencies": "The exact Lean definitions use ordinary real arithmetic, natural powers and real logarithms. The checked mathematical correspondence for this clause follows from the assigned definitions. The base is the parameter divided by one plus the parameter. The denominator is positive and the base lies strictly between zero and one.",
+      "hypotheses": "Positive index ensures a positive denominator, a base in the open unit interval and a positive logarithmic constant. The base is the parameter divided by one plus the parameter. The denominator is positive and the base lies strictly between zero and one.",
+      "nonvacuity": "The test fails at zero faces and the base powers tend to zero, so the first crossing exists. The base is the parameter divided by one plus the parameter. The denominator is positive and the base lies strictly between zero and one.",
+      "quantifiers": "Every positive natural index is included without a cutoff. The competing exponents in IsLeast are all nonnegative naturals.",
+      "scope_and_credit": "The source names Foltz on the entry that poses the all-index conjecture. Later Lean and numerical work is only partial for this quantifier. The base is the parameter divided by one plus the parameter. The denominator is positive and the base lies strictly between zero and one.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive-index domain includes index one, where the exact first crossing is six. The numerator is twice the kth power of the base. The denominator is one plus the power at twice k, which is positive even at zero faces.",
+      "clause": "concurrence",
+      "conclusion": "The numerator is twice the kth power of the base. The denominator is one plus the power at twice k, which is positive even at zero faces.",
+      "definitions": "The numerator is twice the kth power of the base. The denominator is one plus the power at twice k, which is positive even at zero faces.",
+      "dependencies": "The exact Lean definitions use ordinary real arithmetic, natural powers and real logarithms. The checked mathematical correspondence for this clause follows from the assigned definitions. The numerator is twice the kth power of the base. The denominator is one plus the power at twice k, which is positive even at zero faces.",
+      "hypotheses": "Positive index ensures a positive denominator, a base in the open unit interval and a positive logarithmic constant. The numerator is twice the kth power of the base. The denominator is one plus the power at twice k, which is positive even at zero faces.",
+      "nonvacuity": "The test fails at zero faces and the base powers tend to zero, so the first crossing exists. The numerator is twice the kth power of the base. The denominator is one plus the power at twice k, which is positive even at zero faces.",
+      "quantifiers": "Every positive natural index is included without a cutoff. The competing exponents in IsLeast are all nonnegative naturals.",
+      "scope_and_credit": "The source names Foltz on the entry that poses the all-index conjecture. Later Lean and numerical work is only partial for this quantifier. The numerator is twice the kth power of the base. The denominator is one plus the power at twice k, which is positive even at zero faces.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive-index domain includes index one, where the exact first crossing is six. The least predicate requires membership in the strict-crossing set and a lower bound on every other successful exponent.",
+      "clause": "least",
+      "conclusion": "The least predicate requires membership in the strict-crossing set and a lower bound on every other successful exponent.",
+      "definitions": "The least predicate requires membership in the strict-crossing set and a lower bound on every other successful exponent.",
+      "dependencies": "The exact Lean definitions use ordinary real arithmetic, natural powers and real logarithms. The checked mathematical correspondence for this clause follows from the assigned definitions. The least predicate requires membership in the strict-crossing set and a lower bound on every other successful exponent.",
+      "hypotheses": "Positive index ensures a positive denominator, a base in the open unit interval and a positive logarithmic constant. The least predicate requires membership in the strict-crossing set and a lower bound on every other successful exponent.",
+      "nonvacuity": "The test fails at zero faces and the base powers tend to zero, so the first crossing exists. The least predicate requires membership in the strict-crossing set and a lower bound on every other successful exponent.",
+      "quantifiers": "Every positive natural index is included without a cutoff. The competing exponents in IsLeast are all nonnegative naturals.",
+      "scope_and_credit": "The source names Foltz on the entry that poses the all-index conjecture. Later Lean and numerical work is only partial for this quantifier. The least predicate requires membership in the strict-crossing set and a lower bound on every other successful exponent.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive-index domain includes index one, where the exact first crossing is six. The comparator is strict at one half. At zero faces the value is one and does not pass the test.",
+      "clause": "strict",
+      "conclusion": "The comparator is strict at one half. At zero faces the value is one and does not pass the test.",
+      "definitions": "The comparator is strict at one half. At zero faces the value is one and does not pass the test.",
+      "dependencies": "The exact Lean definitions use ordinary real arithmetic, natural powers and real logarithms. The checked mathematical correspondence for this clause follows from the assigned definitions. The comparator is strict at one half. At zero faces the value is one and does not pass the test.",
+      "hypotheses": "Positive index ensures a positive denominator, a base in the open unit interval and a positive logarithmic constant. The comparator is strict at one half. At zero faces the value is one and does not pass the test.",
+      "nonvacuity": "The test fails at zero faces and the base powers tend to zero, so the first crossing exists. The comparator is strict at one half. At zero faces the value is one and does not pass the test.",
+      "quantifiers": "Every positive natural index is included without a cutoff. The competing exponents in IsLeast are all nonnegative naturals.",
+      "scope_and_credit": "The source names Foltz on the entry that poses the all-index conjecture. Later Lean and numerical work is only partial for this quantifier. The comparator is strict at one half. At zero faces the value is one and does not pass the test.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive-index domain includes index one, where the exact first crossing is six. The constant is the natural logarithm of two plus the nonnegative square root of three, and is positive.",
+      "clause": "logarithm",
+      "conclusion": "The constant is the natural logarithm of two plus the nonnegative square root of three, and is positive.",
+      "definitions": "The constant is the natural logarithm of two plus the nonnegative square root of three, and is positive.",
+      "dependencies": "The exact Lean definitions use ordinary real arithmetic, natural powers and real logarithms. The checked mathematical correspondence for this clause follows from the assigned definitions. The constant is the natural logarithm of two plus the nonnegative square root of three, and is positive.",
+      "hypotheses": "Positive index ensures a positive denominator, a base in the open unit interval and a positive logarithmic constant. The constant is the natural logarithm of two plus the nonnegative square root of three, and is positive.",
+      "nonvacuity": "The test fails at zero faces and the base powers tend to zero, so the first crossing exists. The constant is the natural logarithm of two plus the nonnegative square root of three, and is positive.",
+      "quantifiers": "Every positive natural index is included without a cutoff. The competing exponents in IsLeast are all nonnegative naturals.",
+      "scope_and_credit": "The source names Foltz on the entry that poses the all-index conjecture. Later Lean and numerical work is only partial for this quantifier. The constant is the natural logarithm of two plus the nonnegative square root of three, and is positive.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive-index domain includes index one, where the exact first crossing is six. The factor is twice the square of the index plus twice the index plus one half. At index one it is four and one half.",
+      "clause": "quadratic",
+      "conclusion": "The factor is twice the square of the index plus twice the index plus one half. At index one it is four and one half.",
+      "definitions": "The factor is twice the square of the index plus twice the index plus one half. At index one it is four and one half.",
+      "dependencies": "The exact Lean definitions use ordinary real arithmetic, natural powers and real logarithms. The checked mathematical correspondence for this clause follows from the assigned definitions. The factor is twice the square of the index plus twice the index plus one half. At index one it is four and one half.",
+      "hypotheses": "Positive index ensures a positive denominator, a base in the open unit interval and a positive logarithmic constant. The factor is twice the square of the index plus twice the index plus one half. At index one it is four and one half.",
+      "nonvacuity": "The test fails at zero faces and the base powers tend to zero, so the first crossing exists. The factor is twice the square of the index plus twice the index plus one half. At index one it is four and one half.",
+      "quantifiers": "Every positive natural index is included without a cutoff. The competing exponents in IsLeast are all nonnegative naturals.",
+      "scope_and_credit": "The source names Foltz on the entry that poses the all-index conjecture. Later Lean and numerical work is only partial for this quantifier. The factor is twice the square of the index plus twice the index plus one half. At index one it is four and one half.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive-index domain includes index one, where the exact first crossing is six. Natural floor acts on the entire positive product before one is added. It has the same result as ordinary floor on this domain.",
+      "clause": "floor",
+      "conclusion": "Natural floor acts on the entire positive product before one is added. It has the same result as ordinary floor on this domain.",
+      "definitions": "Natural floor acts on the entire positive product before one is added. It has the same result as ordinary floor on this domain.",
+      "dependencies": "The exact Lean definitions use ordinary real arithmetic, natural powers and real logarithms. The checked mathematical correspondence for this clause follows from the assigned definitions. Natural floor acts on the entire positive product before one is added. It has the same result as ordinary floor on this domain.",
+      "hypotheses": "Positive index ensures a positive denominator, a base in the open unit interval and a positive logarithmic constant. Natural floor acts on the entire positive product before one is added. It has the same result as ordinary floor on this domain.",
+      "nonvacuity": "The test fails at zero faces and the base powers tend to zero, so the first crossing exists. Natural floor acts on the entire positive product before one is added. It has the same result as ordinary floor on this domain.",
+      "quantifiers": "Every positive natural index is included without a cutoff. The competing exponents in IsLeast are all nonnegative naturals.",
+      "scope_and_credit": "The source names Foltz on the entry that poses the all-index conjecture. Later Lean and numerical work is only partial for this quantifier. Natural floor acts on the entire positive product before one is added. It has the same result as ordinary floor on this domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive-index domain includes index one, where the exact first crossing is six. The conjecture quantifies every strictly positive natural index and has no finite upper cutoff. The first index is included.",
+      "clause": "all",
+      "conclusion": "The conjecture quantifies every strictly positive natural index and has no finite upper cutoff. The first index is included.",
+      "definitions": "The conjecture quantifies every strictly positive natural index and has no finite upper cutoff. The first index is included.",
+      "dependencies": "The exact Lean definitions use ordinary real arithmetic, natural powers and real logarithms. The checked mathematical correspondence for this clause follows from the assigned definitions. The conjecture quantifies every strictly positive natural index and has no finite upper cutoff. The first index is included.",
+      "hypotheses": "Positive index ensures a positive denominator, a base in the open unit interval and a positive logarithmic constant. The conjecture quantifies every strictly positive natural index and has no finite upper cutoff. The first index is included.",
+      "nonvacuity": "The test fails at zero faces and the base powers tend to zero, so the first crossing exists. The conjecture quantifies every strictly positive natural index and has no finite upper cutoff. The first index is included.",
+      "quantifiers": "Every positive natural index is included without a cutoff. The competing exponents in IsLeast are all nonnegative naturals.",
+      "scope_and_credit": "The source names Foltz on the entry that poses the all-index conjecture. Later Lean and numerical work is only partial for this quantifier. The conjecture quantifies every strictly positive natural index and has no finite upper cutoff. The first index is included.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive-index domain includes index one, where the exact first crossing is six. The proposed floor value must both cross and be no greater than any crossing exponent. A proof of crossing alone leaves this target unresolved.",
+      "clause": "attainment",
+      "conclusion": "The proposed floor value must both cross and be no greater than any crossing exponent. A proof of crossing alone leaves this target unresolved.",
+      "definitions": "The proposed floor value must both cross and be no greater than any crossing exponent. A proof of crossing alone leaves this target unresolved.",
+      "dependencies": "The exact Lean definitions use ordinary real arithmetic, natural powers and real logarithms. The checked mathematical correspondence for this clause follows from the assigned definitions. The proposed floor value must both cross and be no greater than any crossing exponent. A proof of crossing alone leaves this target unresolved.",
+      "hypotheses": "Positive index ensures a positive denominator, a base in the open unit interval and a positive logarithmic constant. The proposed floor value must both cross and be no greater than any crossing exponent. A proof of crossing alone leaves this target unresolved.",
+      "nonvacuity": "The test fails at zero faces and the base powers tend to zero, so the first crossing exists. The proposed floor value must both cross and be no greater than any crossing exponent. A proof of crossing alone leaves this target unresolved.",
+      "quantifiers": "Every positive natural index is included without a cutoff. The competing exponents in IsLeast are all nonnegative naturals.",
+      "scope_and_credit": "The source names Foltz on the entry that poses the all-index conjecture. Later Lean and numerical work is only partial for this quantifier. The proposed floor value must both cross and be no greater than any crossing exponent. A proof of crossing alone leaves this target unresolved.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f2a2af3addd39ba9fc84a50534908613d0bb267bd7a09f0770bd267c1f56bdeb",
+  "repository": "lean4human/L4H-20261223-161620-7052-FoltzConcurrenceFloor",
+  "reviewer_operation": "site-review-BU3YW_KU-sY44bbv1qFWEwDnZWYKM5B-SOzHn7vVRSs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The assigned source poses an unrestricted strict-threshold conjecture. The decoded statement and the Lean least-element predicate both require the proposed value to cross and rule out every smaller candidate for each positive index.",
+  "source_digest": "2a2b9cf54b3d9023736bc5a2ac2f35ecccc95fd78414dee9bf40967da2960d43",
+  "target_id": "proposition"
+}

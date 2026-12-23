@@ -1,0 +1,129 @@
+{
+  "clauses": [
+    {
+      "excerpt": "u = 2*n*(n+1)",
+      "id": "parameter",
+      "lean_fragment": "2 * (n : ℝ) * (n + 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x = u/(u+1)",
+      "id": "base",
+      "lean_fragment": "foltzU n / (foltzU n + 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "2*x^k/(1 + x^(2*k))",
+      "id": "concurrence",
+      "lean_fragment": "2 * foltzX n ^ k / (1 + foltzX n ^ (2 * k))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "least k",
+      "id": "least",
+      "lean_fragment": "IsLeast {k : ℕ | foltzC n k < 1 / 2} a",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "< 1/2",
+      "id": "strict",
+      "lean_fragment": "foltzC n k < 1 / 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "log(2+sqrt(3))",
+      "id": "logarithm",
+      "lean_fragment": "Real.log (2 + Real.sqrt 3)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "2*n^2 + 2*n + 1/2",
+      "id": "quadratic",
+      "lean_fragment": "2 * (n : ℝ) ^ 2 + 2 * n + 1 / 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "floor(log(2+sqrt(3))*(2*n^2 + 2*n + 1/2)) + 1",
+      "id": "floor",
+      "lean_fragment": "⌊foltzL * (2 * (n : ℝ) ^ 2 + 2 * n + 1 / 2)⌋₊ + 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Conjecture: a(n)",
+      "id": "all",
+      "lean_fragment": "∀ n : ℕ, 0 < n →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) = floor",
+      "id": "attainment",
+      "lean_fragment": "foltzFirst n (⌊foltzL",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-e7e0936c40062cb2a3720192307fcb9b7e4f9053",
+  "reading": {
+    "en": {
+      "contribution": "Finding one exponent that works leaves open whether a smaller exponent already crosses the threshold.",
+      "credit": "Scott M. Foltz posed this conjecture in the third revision of A401168. Open Math Agents verifies that the proposed exponent works. Minimality for all indices remains open. Malcolm McBratney reports a larger finite check in Theorem C of an unreviewed note.",
+      "motivation": "The exact formula takes the reciprocal of a small logarithm. Can replacing that reciprocal by a quadratic expression ever change the integer part of the product?",
+      "statement": "For each integer $n\\ge1$, set $$u=2n(n+1),\\qquad x=\\frac{u}{u+1},\\qquad L=\\log(2+\\sqrt{3}).$$ For each integer $k\\ge0$, put $$C_n(k)=\\frac{2x^k}{1+x^{2k}}.$$ Let $a(n)$ be the least $k$ with $C_n(k)<1/2$.\n\nIs the following identity true for every positive integer $n$?\n\n$$a(n)=\\left\\lfloor L\\left(2n^2+2n+\\tfrac12\\right)\\right\\rfloor+1.$$",
+      "title": "Does Foltz’s quadratic floor always give the first crossing below one half?"
+    },
+    "zh": {
+      "contribution": "即使给出的指数能使共生度降到一半以下，仍要确定是否有更小的指数已经达到这一条件。",
+      "credit": "Scott M. Foltz 在 A401168 的第三版提出猜想。Open Math Agents 已验证给出的指数能使共生度低于一半。它是否总是最小指数仍待解决。Malcolm McBratney 在未经同行评审的报告定理 C 中给出了更大的有限验证范围。",
+      "motivation": "精确公式中有一个很小的对数的倒数。用二次式替换这个倒数后，乘积的整数部分会不会改变？",
+      "statement": "对每个整数 $n\\ge1$，令 $$u=2n(n+1),\\qquad x=\\frac{u}{u+1},\\qquad L=\\log(2+\\sqrt{3}).$$ 对每个整数 $k\\ge0$，记 $$C_n(k)=\\frac{2x^k}{1+x^{2k}}.$$ 令 $a(n)$ 为满足 $C_n(k)<1/2$ 的最小非负整数 $k$。\n\n是否每个正整数 $n$ 都满足下式？\n\n$$a(n)=\\left\\lfloor L\\left(2n^2+2n+\\tfrac12\\right)\\right\\rfloor+1.$$",
+      "title": "Foltz 的二次取整公式是否总能给出共生度首次低于一半的次数？"
+    }
+  },
+  "repository": "lean4human/L4H-20261223-161620-7052-FoltzConcurrenceFloor",
+  "review_scope": {
+    "boundary_cases": "The quantifier includes the first index and extends without an upper bound. The floor is taken after multiplication and one is added outside it.",
+    "correspondence": {
+      "conclusion": "The proposed integer belongs to the defining set and is at most every member.",
+      "correspondence": "The least-element predicate tests both attainment and minimality. The floor on nonnegative reals agrees with the ordinary floor of this positive expression. The quantifier includes the first index and extends without an upper bound. The floor is taken after multiplication and one is added outside it.",
+      "definitions": "Use the natural logarithm and positive square root. The threshold is strict. The floor is applied to the full product.",
+      "hypotheses": "Every positive integer index with no cutoff.",
+      "reviewer": "site-review-BU3YW_KU-sY44bbv1qFWEwDnZWYKM5B-SOzHn7vVRSs",
+      "scope": "The quantifier includes the first index and extends without an upper bound. The floor is taken after multiplication and one is added outside it.",
+      "source_statement": "For each integer $n\\ge1$, set $$u=2n(n+1),\\qquad x=\\frac{u}{u+1},\\qquad L=\\log(2+\\sqrt{3}).$$ For each integer $k\\ge0$, put $$C_n(k)=\\frac{2x^k}{1+x^{2k}}.$$ Let $a(n)$ be the least $k$ with $C_n(k)<1/2$.\n\nIs the following identity true for every positive integer $n$?\n\n$$a(n)=\\left\\lfloor L\\left(2n^2+2n+\\tfrac12\\right)\\right\\rfloor+1.$$"
+    },
+    "dependencies": "Natural exponents, real powers, logarithms, the square root, integer parts, finite lists and limits as appropriate to this target.",
+    "domains": "Use the natural logarithm and positive square root. The threshold is strict. The floor is applied to the full product.",
+    "nonvacuity": "At the first index five faces leave the concurrence above one half and six put it below one half.",
+    "preparer": "site-publication-e7e0936c40062cb2a3720192307fcb9b7e4f9053",
+    "reviewer": "site-review-BU3YW_KU-sY44bbv1qFWEwDnZWYKM5B-SOzHn7vVRSs",
+    "source_sha256": "2a2b9cf54b3d9023736bc5a2ac2f35ecccc95fd78414dee9bf40967da2960d43",
+    "target_digest": "bb8b97bb59277dbc85b4ac43e3083bf532454ce50fb07c2dba0153380b49e6db"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Scott M. Foltz"
+    ],
+    "locator": "OEIS A401168, revision fourteen, lines five and ten, least exponent and conjecture for all positive indices",
+    "path": "README.md",
+    "prior_credit": "Scott M. Foltz posed this conjecture in the third revision of A401168. Open Math Agents verifies that the proposed exponent works. Minimality for all indices remains open. Malcolm McBratney reports a larger finite check in Theorem C of an unreviewed note.",
+    "revision": "e7e0936c40062cb2a3720192307fcb9b7e4f9053",
+    "sha256": "2a2b9cf54b3d9023736bc5a2ac2f35ecccc95fd78414dee9bf40967da2960d43"
+  },
+  "source_digest": "2a2b9cf54b3d9023736bc5a2ac2f35ecccc95fd78414dee9bf40967da2960d43",
+  "sources": {
+    "README.md": {
+      "sha256": "2a2b9cf54b3d9023736bc5a2ac2f35ecccc95fd78414dee9bf40967da2960d43"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.SpecialFunctions.Log.Basic\n\nnoncomputable def foltzU (n : ℕ) : ℝ := 2 * (n : ℝ) * (n + 1)\n\nnoncomputable def foltzX (n : ℕ) : ℝ := foltzU n / (foltzU n + 1)\n\nnoncomputable def foltzC (n k : ℕ) : ℝ :=\n  2 * foltzX n ^ k / (1 + foltzX n ^ (2 * k))\n\ndef foltzFirst (n a : ℕ) : Prop :=\n  IsLeast {k : ℕ | foltzC n k < 1 / 2} a\n\nnoncomputable def foltzL : ℝ := Real.log (2 + Real.sqrt 3)\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 0 < n →\n    foltzFirst n (⌊foltzL * (2 * (n : ℝ) ^ 2 + 2 * n + 1 / 2)⌋₊ + 1)\n",
+    "state": "preparing",
+    "target_digest": "bb8b97bb59277dbc85b4ac43e3083bf532454ce50fb07c2dba0153380b49e6db"
+  },
+  "target_id": "proposition"
+}
